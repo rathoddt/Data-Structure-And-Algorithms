@@ -2,10 +2,10 @@
 
 ### Fundamentals
 Analysis of Algorithms
-    * Time and Space Complexity
-    * Recurrence relations
-    * Apriori Analysis
-    * Complexity classes
+- Time and Space Complexity
+- Recurrence relations
+- Apriori Analysis
+- Complexity classes
 
 Apriori(approximation)
 
@@ -55,5 +55,10 @@ Apriori(approximation)
         * Level order traversal
 
 9) Dynamic programming
+    - Advanced version of recursion
+
+10) Hashing    
+11) Trie
+12) Greedy Algorithms
 
 
