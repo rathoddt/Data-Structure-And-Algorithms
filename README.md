@@ -10,9 +10,9 @@ Apriori(approximation)
 
 1) Array & Strings
 2) Recursion
- - Basic applications (Factorial, Fibonacci, series)
- - Divide and conquer
- - Sorting (Merge sort, Quick Sort, Binary)
+    - Basic applications (Factorial, Fibonacci, series)
+    - Divide and conquer
+    - Sorting (Merge sort, Quick Sort, Binary)
 
 3) Sorting algorithms
  - Comparision
