@@ -2,10 +2,10 @@
 
 ### Fundamentals
 Analysis of Algorithms
-    - Time and Space Complexity
-    - Recurrence relations
-    - Apriori Analysis
-    - Complexity classes
+    * Time and Space Complexity
+    * Recurrence relations
+    * Apriori Analysis
+    * Complexity classes
 
 Apriori(approximation)
 
@@ -32,3 +32,28 @@ Apriori(approximation)
     - Linear search O(n)
         *
     - Binary search O(nlogn)
+        * Array
+        * Matrix
+5) Linked List
+    - Reversal
+    - Cycle detection
+        * fast pointer & slow pointer
+    - Sorting algos
+    - Modify linked list
+6) Stack and queues
+    - implementation: array / linked list
+7) Tree
+    - Binary tree 
+        * CBT, FBT, ACBT
+        * Views of tree
+        * Tree traversal
+    - Binary search tree
+        * Inorder traversal => sorted array
+        * Pre/post order
+8) Graph
+    - BFT & DFT(Traversal)
+        * Level order traversal
+
+9) Dynamic programming
+
+
