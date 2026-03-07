@@ -1,9 +1,11 @@
 # Data-Structure-And-Algorithms
 
 ### Fundamentals
-- Time and Space Complexity
-- Recurrence relations
-- Apriori Analysis
+Analysis of Algorithms
+    - Time and Space Complexity
+    - Recurrence relations
+    - Apriori Analysis
+    - Complexity classes
 
 Apriori(approximation)
 
@@ -15,13 +17,18 @@ Apriori(approximation)
     - Sorting (Merge sort, Quick Sort, Binary)
 
 3) Sorting algorithms
- - Comparision
-   * Selection
-   * Bubble
-   * Insertion
-   * Heap
-   * Shell
-- Non-comparision
-   * Count
-   * Radix
-   * Bucket
+    - Comparision
+    * Selection
+    * Bubble
+    * Insertion
+    * Heap
+    * Shell
+    - Non-comparision
+    * Count
+    * Radix
+    * Bucket
+
+4) Searching Algorithms
+    - Linear search O(n)
+        *
+    - Binary search O(nlogn)
