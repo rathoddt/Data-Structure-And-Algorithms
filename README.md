@@ -6,3 +6,10 @@
 - Apriori Analysis
 
 Apriori(approximation)
+
+
+Array & Strings
+Recursion
+ - Basic applications (Factorial, Fibonacci, series)
+ - Divide and conquer
+ - Sorting (Merge sort, Quick Sort, Binary)
