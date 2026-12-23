@@ -40,6 +40,9 @@ Apriori(approximation)
         * fast pointer & slow pointer
     - Sorting algos
     - Modify linked list
+    - Circular queue
+    - Skip list
+    - Dqueue    
 6) Stack and queues
     - implementation: array / linked list
 7) Tree
@@ -60,5 +63,12 @@ Apriori(approximation)
 10) Hashing    
 11) Trie
 12) Greedy Algorithms
+    - Djkstra's algorithm
+    - Minimum spanning tree
+13) Addtional
+    - Bit manipulation
+    - String matching algo
+    - Competitive programming
+    - Backtracking
 
 
